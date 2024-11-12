@@ -1,0 +1,8 @@
+'resource_directory_name': 'cfg/navigation_cfg'
+'init_file_name': 'navigation.ini'
+'obs_range_name': '/rs_local_path_planner'
+'min_obs_name': '/rs_local_path_planner'
+'LiDAR_name' : '/c32'
+'middle_LiDAR_name' : '/mrs1000'
+'lower_LiDAR_name' : '/tim551'
+sonar_active: false
