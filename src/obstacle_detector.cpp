@@ -13,7 +13,7 @@
 #include <sensor_msgs/msg/image.hpp>
 #include <std_srvs/srv/set_bool.hpp>
 #include <std_srvs/srv/trigger.hpp>
-#include <ros_mercury_interfaces/msg/mercury_state_msg.hpp>
+// #include <ros_mercury_interfaces/msg/mercury_state_msg.hpp>
 #include <ros2_rs_interfaces/msg/obstacles.hpp>
 // #include <ros2_rs_miyauchi_interfaces/msg/obstacle_info_array.hpp>
 #include <cv_bridge/cv_bridge.h>

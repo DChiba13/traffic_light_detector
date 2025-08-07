@@ -21,14 +21,14 @@ find_package(rclcpp REQUIRED)
 find_package(std_msgs REQUIRED)
 find_package(std_srvs REQUIRED)
 find_package(ros2_rs_interfaces REQUIRED)
-find_package(ros2_rs_miyauchi_interfaces REQUIRED)
+# find_package(ros2_rs_miyauchi_interfaces REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(sensor_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(cv_bridge REQUIRED)
 find_package(tf2 REQUIRED)
 find_package(rclcpp_components REQUIRED)
-find_package(ros_mercury_interfaces REQUIRED)
+# find_package(ros_mercury_interfaces REQUIRED)
 find_package(ament_index_cpp REQUIRED)
 set(NODES rs_obstacle_detector)
 
@@ -36,7 +36,7 @@ add_library(${PROJECT_NAME} SHARED
   src/obstacle_detector.cpp
 )
 ament_target_dependencies(${PROJECT_NAME} rclcpp std_msgs std_srvs ros2_rs_interfaces geometry_msgs
-                                          sensor_msgs nav_msgs cv_bridge tf2 rclcpp_components ros_mercury_interfaces 
+                                          sensor_msgs nav_msgs cv_bridge tf2 rclcpp_components #ros_mercury_interfaces 
                                           ament_index_cpp)
 target_link_libraries(${PROJECT_NAME} rs_navi ${Boost_LIBRARIES})
 rclcpp_components_register_nodes(${PROJECT_NAME} "project_ryusei::ROS2ObstacleDetector")
